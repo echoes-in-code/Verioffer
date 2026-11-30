@@ -1,0 +1,30 @@
+{
+    "name": "verioffer",
+    "version": "1.0.0",
+    "description": "Secure recruitment offer verification, duplicate/fake detection, consent-based compensation sharing, and evidence-backed fraud & blacklist platform",
+    "type": "module",
+    "scripts": {
+        "dev": "concurrently \"npm:dev:server\" \"npm:dev:client\"",
+        "dev:server": "node --watch index.js",
+        "start": "node index.js",
+        "dev:client": "vite",
+        "build": "vite build",
+        "test": "node --test platform.test.js"
+    },
+    "dependencies": {
+        "cors": "^2.8.5",
+        "express": "^5.1.0",
+        "lucide-react": "^0.511.0",
+        "multer": "^2.0.0",
+        "pdfkit": "^0.16.0",
+        "react": "^19.1.0",
+        "react-dom": "^19.1.0"
+    },
+    "devDependencies": {
+        "@tailwindcss/vite": "^4.1.0",
+        "@vitejs/plugin-react": "^4.4.0",
+        "concurrently": "^10.0.7",
+        "tailwindcss": "^4.1.0",
+        "vite": "^6.3.0"
+    }
+}
